@@ -109,3 +109,8 @@ lcd4linux -f lcd4linux.conf
 
 ### 效果图
 ![lcd4linux-IMG](https://blog.joylau.cn/blog/lcd4linux-IMG_9132.png)
+
+
+## 更新
+后来我又自己做了一个 lcd4linux 的镜像，包含 PNG,DPF 驱动, 地址： https://hub.docker.com/r/joyfay/lcd4linux-ax206
+
